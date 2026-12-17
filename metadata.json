@@ -1,0 +1,6 @@
+{
+  "name": "MCOT Digital Revenue Hub",
+  "description": "ระบบบันทึก Performance และแดชบอร์ดสินทรัพย์ดิจิทัล บมจ.อสมท (เริ่มปี 2569)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
